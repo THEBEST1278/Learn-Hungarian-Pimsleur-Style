@@ -849,3 +849,34 @@ return {
   "ők": L("they", ["these"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "gyerekem": { en: "my child", match: [] },
+  "buszon": { en: "on the bus", match: ["on the bus"] },
+  "kávézóban": { en: "in the café", match: ["café"] },
+  "menj": { en: "go!", match: ["go"] },
+  "légy": { en: "be! (légy szíves: please)", match: [] },
+  "szíves": { en: "kind (légy szíves: please)", match: [] },
+  "kenyérre": { en: "(need) bread", match: ["bread"] },
+  "tejre": { en: "(need) milk", match: ["milk"] },
+  "tojásra": { en: "(need) eggs", match: ["eggs"] },
+  "szükségünk": { en: "our need (szükségünk van: we need)", match: ["need"] },
+  "paradicsomra": { en: "(need) tomatoes", match: ["tomatoes"] },
+  "vegyél": { en: "buy! (ne vegyél: don't buy)", match: ["buy"] },
+  "múzeumba": { en: "to the museum", match: ["the museum"] },
+  "étel": { en: "food", match: ["food"] },
+  "maradok": { en: "I stay", match: [] },
+  "drágám": { en: "my dear", match: ["my dear"] },
+  "mondja": { en: "(he, she) says", match: ["says"] },
+  "igyál": { en: "drink!", match: ["drink"] },
+  "aludj": { en: "sleep!", match: ["sleep"] },
+  "sokat": { en: "a lot", match: ["a lot"] },
+  "dolgozni": { en: "to work", match: ["work"] },
+  "Anna": { en: "Anna (a name)", match: ["anna"] },
+  "mondta": { en: "(he, she) said", match: ["said"] },
+  "pénztárcám": { en: "my wallet", match: ["my wallet"] },
+  "aggódott": { en: "(he, she) was worried", match: ["was", "worried"] },
+  "férfi": { en: "a man", match: ["a man"] },
+  "pénztárcája": { en: "(your) wallet", match: ["wallet"] },
+});

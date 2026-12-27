@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 837 recorded so far.
+For a woman: these are the forms a woman says. 0 of 869 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1027,3 +1027,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ee70d2c3c3` | folyó | FOH-yohh | name of ly, j (letter) |  |
 | `2db66b85e2` | A Duna egy folyó. | o DU-no edy FOH-yohh. | example for ly, j: The Danube is a river. |  |
 | `df0d95ada9` | három | HAH-rohm | name of r (letter) |  |
+
+## Short texts
+
+| File name | Hungarian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bde488b187` | nyitva | NYIT-vo | Signs in town: Open |  |
+| `0c567af8e4` | ma zárva | mo ZAHR-vo | Signs in town: Closed today |  |
+| `9b5e74e047` | mosdó | MOHSH-dohh | Signs in town: Toilet |  |
+| `a198357d39` | gyógyszertár | DYOHHDY-ser-tahr | Signs in town: Pharmacy |  |
+| `fbf9b3076c` | jó napot kívánok! Eszter vagyok. | yohh NO-poht KEE-vah-nohk! ES-ter VO-dyohk. | Eszter introduces herself: Hello! My name is Eszter. |  |
+| `9cbec5d1ab` | Budapesten lakom. | BU-do-pesh-ten LO-kohm. | Eszter introduces herself: I live in Budapest. |  |
+| `d6a2dde8b2` | harmincéves vagyok, és tanár vagyok. | HOR-min-tsay-vesh VO-dyohk, aysh TO-nahr VO-dyohk. | Eszter introduces herself: I'm thirty, and I'm a teacher. |  |
+| `11d15a5d22` | házas vagyok, és két gyerekem van. | HAH-zosh VO-dyohk, aysh kayt DYEH-reh-kem von. | Eszter introduces herself: I'm married and I have two children. |  |
+| `6ca17fce36` | szeretem a zenét. | SEH-reh-tem o ZEH-nayt. | Eszter introduces herself: I like music. |  |
+| `df93c08093` | menj a piacra, légy szíves. | menyny o PI-ots-ro, laydy SEE-vesh. | A shopping list: Please go to the market. |  |
+| `f60d1df343` | kenyérre, tejre és tojásra van szükségünk. | KEH-nyayr-reh, TEY-reh aysh TOH-yahsh-ro von SEWK-shay-gewnk. | A shopping list: We need bread, milk and eggs. |  |
+| `6fab1c8cd7` | és egy kiló paradicsomra. | aysh edy KI-lohh PO-ro-di-chohm-ro. | A shopping list: And a kilo of tomatoes. |  |
+| `212524c5e3` | ne vegyél halat: túl drága. | neh VEH-dyayl HO-lot: tool DRAH-go. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `a371e15e4c` | köszönöm! este találkozunk. | KEU-seu-neum! ESH-teh TO-lahl-koh-zunk. | A shopping list: Thank you! See you this evening. |  |
+| `a3af62efc3` | szia! most Szegeden vagyok. | SI-o! mohsht SEH-geh-den VO-dyohk. | A message from Szeged: Hi! I'm in Szeged now. |  |
+| `fe51ef9e5d` | először vagyok itt, és nagyon szép. | EH-leuu-seur VO-dyohk itt, aysh NO-dyohn sayp. | A message from Szeged: This is my first time here, and it's very beautiful. |  |
+| `167357500f` | tegnap a múzeumba mentem. | TEG-nop o MOO-zeh-um-bo MEN-tem. | A message from Szeged: Yesterday I went to the museum. |  |
+| `b5356f7403` | az étel nagyon finom, és olcsó. | oz AY-tel NO-dyohn FI-nohm, aysh OHL-chohh. | A message from Szeged: The food is very good, and it's cheap. |  |
+| `99f352789b` | holnap esni fog, ezért a szállodában maradok. | HOHL-nop ESH-ni fohg, EH-zayrt o SAHL-loh-dah-bon MO-ro-dohk. | A message from Szeged: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `2bfd333cc6` | hiányzol! | HI-ahny-zohl! | A message from Szeged: I miss you! |  |
+| `eeaad2cdea` | szia, drágám! hogy vagy ma? | SI-o, DRAH-gahm! hohdy vody mo? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `4a70a5f0b1` | anya azt mondja, hogy lázas vagy. | O-nyo ozt MOHN-dyo, hohdy LAH-zosh vody. | A message from Grandma: Your mum says you have a fever. |  |
+| `5d4dc4a416` | igyál teát, és aludj sokat. | I-dyahl TEH-aht, aysh O-ludydy SHOH-kot. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `a1ed054deb` | ne menj holnap dolgozni. | neh menyny HOHL-nop DOHL-gohz-ni. | A message from Grandma: Don't go to work tomorrow. |  |
+| `65c37aa8d6` | imádkozom érted. | I-mahd-koh-zohm AYR-ted. | A message from Grandma: I'm praying for you. |  |
+| `4c9c5fc43d` | jobbulást! Isten áldjon! | YOHB-bu-lahsht! ISH-ten AHL-dyohn! | A message from Grandma: Get well soon. God bless you! |  |
+| `467c67f454` | egy nap Anna elment a piacra. | edy nop ON-no EL-ment o PI-ots-ro. | The lost wallet: One day Anna went to the market. |  |
+| `c66d9543b0` | hirtelen azt mondta: "hol van a pénztárcám?" | HIR-teh-len ozt MOHND-to: "hohl von o PAYNZ-tahr-tsahm?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `bc6103435e` | nagyon aggódott. | NO-dyohn OG-gohh-dohtt. | The lost wallet: She was very worried. |  |
+| `9eafb19cef` | egy férfi azt mondta: "ez az Ön pénztárcája?" | edy FAYR-fi ozt MOHND-to: "ez oz eun PAYNZ-tahr-tsah-yo?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2922bdc7ca` | "igen! köszönöm!" mondta Anna. | "I-gen! KEU-seu-neum!" MOHND-to ON-no. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `47aed45003` | végül boldog volt. "hála Istennek!" | VAY-gewl BOHL-dohg vohlt. "HAH-lo ISH-ten-nek!" | The lost wallet: In the end she was happy. “Thank God!” |  |

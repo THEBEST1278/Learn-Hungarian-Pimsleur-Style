@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 837 recorded so far.
+For a man: these are the forms a man says. 0 of 852 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1027,3 +1027,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ee70d2c3c3` | folyó | FOH-yohh | name of ly, j (letter) |  |
 | `2db66b85e2` | A Duna egy folyó. | o DU-no edy FOH-yohh. | example for ly, j: The Danube is a river. |  |
 | `df0d95ada9` | három | HAH-rohm | name of r (letter) |  |
+
+## Short texts
+
+| File name | Hungarian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bde488b187` | nyitva | NYIT-vo | Signs in town: Open |  |
+| `0c567af8e4` | ma zárva | mo ZAHR-vo | Signs in town: Closed today |  |
+| `9b5e74e047` | mosdó | MOHSH-dohh | Signs in town: Toilet |  |
+| `a198357d39` | gyógyszertár | DYOHHDY-ser-tahr | Signs in town: Pharmacy |  |
+| `1c04f588f9` | szia! bocsánat, elkéstem. | SI-o! BOH-chah-not, EL-kaysh-tem. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `cfafaa00dd` | nagyon esik az eső. | NO-dyohn EH-shik oz EH-sheuu. | A friend who's late: It's raining a lot. |  |
+| `cf9fea049a` | a buszon vagyok. | o BU-sohn VO-dyohk. | A friend who's late: I'm on the bus. |  |
+| `654de46f26` | tíz perc múlva a kávézóban vagyok. | teez perts MOOL-vo o KAH-vay-zohh-bon VO-dyohk. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `803d1267e8` | nagyon éhes vagyok! viszlát! | NO-dyohn AY-hesh VO-dyohk! VIS-laht! | A friend who's late: I'm very hungry! See you soon! |  |
+| `467c67f454` | egy nap Anna elment a piacra. | edy nop ON-no EL-ment o PI-ots-ro. | The lost wallet: One day Anna went to the market. |  |
+| `c66d9543b0` | hirtelen azt mondta: "hol van a pénztárcám?" | HIR-teh-len ozt MOHND-to: "hohl von o PAYNZ-tahr-tsahm?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `bc6103435e` | nagyon aggódott. | NO-dyohn OG-gohh-dohtt. | The lost wallet: She was very worried. |  |
+| `9eafb19cef` | egy férfi azt mondta: "ez az Ön pénztárcája?" | edy FAYR-fi ozt MOHND-to: "ez oz eun PAYNZ-tahr-tsah-yo?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2922bdc7ca` | "igen! köszönöm!" mondta Anna. | "I-gen! KEU-seu-neum!" MOHND-to ON-no. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `47aed45003` | végül boldog volt. "hála Istennek!" | VAY-gewl BOHL-dohg vohlt. "HAH-lo ISH-ten-nek!" | The lost wallet: In the end she was happy. “Thank God!” |  |
